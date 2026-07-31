@@ -139,13 +139,4 @@ at actually finding jams. This gap between a very high ROC-AUC and a
 lower PR-AUC is expected and worth explaining in your report: it's the
 standard signature of a rare-event detection problem, not a modeling error.
 
-## 6. Notes for your report/presentation
 
-- State clearly: **algorithm used = Random Forest Classifier**
-  (with Logistic Regression as baseline), **why** (see Section 2), and
-  **what the output means** (a jam-risk probability per bag; the top
-  drivers are gap-to-previous-bag, vibration, and bag rigidity/weight —
-  matching the assignment's description of jam causes).
-- Feel free to re-run with different `test_size`, `n_estimators`, or
-  add SMOTE/oversampling if you want to push recall further — this is
-  a good discussion point for "future work" in the report.
